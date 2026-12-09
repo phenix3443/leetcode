@@ -1,0 +1,17 @@
+{
+  "title": "leetcode",
+  "description": "leetcode 代码笔记。",
+  "navigation": {
+    "项目介绍": "#overview",
+    "许可": "#license",
+    "支持": "#support",
+    "问题反馈": "https://github.com/phenix3443/leetcode/issues"
+  },
+  "badges": [
+    {
+      "label": "License: MIT",
+      "url": "https://github.com/phenix3443/leetcode/blob/master/LICENSE",
+      "image": "https://img.shields.io/badge/license-MIT-blue"
+    }
+  ]
+}
